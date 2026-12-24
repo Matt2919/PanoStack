@@ -299,7 +299,8 @@ struct ContentView: View {
             }
         }
         .shadow(color: .black.opacity(0.15), radius: 10, y: 4)
-        .frame(maxWidth: .infinity, maxHeight: 460)
+        .padding(.horizontal, 24)  // clear of the row's rounded corners
+        .frame(maxWidth: .infinity, maxHeight: 380)
         .animation(.default, value: model.settings.format)
     }
 
