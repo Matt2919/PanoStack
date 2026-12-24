@@ -1,0 +1,4 @@
+// Set your own team in Local.xcconfig, which git ignores:
+//     DEVELOPMENT_TEAM = ABCDE12345
+// To use another bundle identifier, change it in the project's build settings.
+#include? "Local.xcconfig"
